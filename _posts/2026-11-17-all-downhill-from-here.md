@@ -81,6 +81,18 @@ alone about 50% of the time in the south.
 counter-intuitive for those of us from the north, but the southern part of the AT gets
 cold in late October. You'll spend a lot of time above 5,000 feet (and below freezing) in NC, TN, and GA. The fear of snow had me up early and hiking south every morning!
 
+In order to provide some balance, here are a few negatives of
+the late-season southbound journey you should keep in mind:
+* The days are constantly getting shorter. This is noticeable
+once you get south and are trying to make more miles. Hiking
+in the dark with a headlamp becomes a necessity.
+* The fall leaves are spectacular, but they obscure the trail
+in the south. The combination of deep leaves and darkness can 
+be a particularly hard thing to navigate. And the leaves
+cover rocks, roots, and other treadway dangers, so you need
+to be even more careful than usual.
+* The seasonal hostels start to close at the end of October.
+
 Preparation Notes
 -----------------
 
@@ -656,6 +668,15 @@ that I took of my own trip have this same bias. If nothing else,
 I didn't want to get my phone wet by taking a picture in the pouring 
 rain!
 
+On the other side of this, don't base you expectations on the 
+famous book called _A Walk in the Woods_ by Bill Bryson. Bryson
+is a great author and this book is certainly entertaining in
+places, but it paints an overly negative picture of the experience.
+This shouldn't be surprising - stories of struggle and mishap 
+are entertaining and Bill is trying to sell books (and movie tickets).
+I read the first eight chapters but put it down after he started
+skipping miles in the Smokies. Not worth the time.
+
 Here are a few tips for dealing with the mental side of an AT hike:
 
 * Take preparation/shake-down seriously. Try to avoid doing anything
@@ -673,14 +694,15 @@ will end. The rain will stop. Your gear will dry. The ache in your
 leg will subside (or at least move to the other leg). You'll meet 
 another hiker soon. You'll be in town soon. Hang in there, the
 problem will pass.
-* I tried to avoid checking on my mileage an/dor elevation
+* I tried to avoid checking on my mileage an/or elevation
 during the day. Constant checking of progress makes the day drag.
 * Text chains with family, classmates, friends back home, and 
 other hikers on the trail provided a big morale boost. 
 * Stretch mileage goals like the Four-State Challenge, the Connecticut 
 Challenge, or just trying to beat your previous mileage record are fun ways to break up the routine of the trip.
 * Always introduce yourself to others at the shelters/campsites and
-make an effort to eat dinner with the group. The human contact (even
+make an effort to eat dinner with the group. Your fellow hikers
+are a blessing. The human contact (even
 with hikers that you know you'll never see again) will help you
 to maintain your sanity.
 * Be honest with yourself before leaving on your hike: **some days
@@ -744,7 +766,7 @@ Electronics
 -----------
 
 I carried:
-* An iPhone 17 with the FarOut app. 
+* An iPhone 16 with the FarOut app. 
 * A Nitecore NU25 headlamp.
 * A Nitecore NB10000 Gen 3 power bank (10,000 mAh capacity)
 * A Garmin InReach Mini 2 satellite messenger.
