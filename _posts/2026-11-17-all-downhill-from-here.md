@@ -481,7 +481,12 @@ you get too worried and/or get off trail for every significant pain
 you'll probably never finish.
 
 Some pains would go away in the afternoon. This generally meant that I 
-needed to "warm up" that part of my body more carefully. 
+needed to "warm up" that part of my body more carefully.
+
+I know this will be difficult for some, but I think one of the most
+important things you can do to avoid injury is to hike by yourself.
+When you are hiking alone you can easily slow down when needed to
+reduce stress on an ache/pain that you are experiencing.
 
 I fell a bunch of times. A few things I noticed:
 * Falls were most common when setting out immediately after a stop of some kind. I needed to force myself to get going slowly 
