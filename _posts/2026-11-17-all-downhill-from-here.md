@@ -227,43 +227,45 @@ There were some areas in southern Maine and New Hampshire where I had
 a hard time covering more than 8 miles in a 12 hour hiking day. The
 terrain was brutal.
 
-The hard miles through Maine and New Hampshire were demoralizing 
+The slow miles through Maine and New Hampshire were demoralizing 
 at times, particularly given my hope of returning to my family
-before Thanksgiving. My advice is: **don't panic**, bigger miles
+before Thanksgiving. Actually, the Thanksgiving deadline wasn't a 
+hope, it was a mandate! :-)  My advice is: **don't panic**, bigger miles
 will come more easily as you get further south. 
 
-I started to feel much stronger after exiting the White Mountains.
+Work up the mileage slowly and avoid injury. I started to feel much stronger after exiting the White Mountains.
 
 I did my first 20 mile day in Vermont. There were a few very smooth 
-days in eastern Vermont (farm country) where I started to test my legs.
+days in eastern Vermont (farm country) where I started to test my legs
+to see what was possible.
 
 By the time I hit Massachusetts I as comfortable walking 20-25 miles 
-per day.  Further south I started to make a few 30 mile days when needed
+per day.  Further south I started to make a few 30-mile days when needed
 to land at an important waypoint (i.e. reaching a store/restaurant before closing, meeting a shuttle driver on time, getting to a town
 a day ahead of schedule just because, etc.).
 
 My longest "normal" day (i.e. repeatable) was 33 miles. I think that
-day was going into the nice dining room at the Big Meadows Lodge in the 
-Shenandoahs. The dinner made it worthwhile.
+day was going into the dining room at the Big Meadows Lodge in  
+Shenandoah National Park. The nice dinner made it all worthwhile.
 
 My longest 24-hour period was logged during the AT Four-State
 Challenge across PA/MD/WV/VA. I did 48 miles that day but needed to
 take a day off to recover. That was fun!
 
 I found it necessary to be up early and moving during every minute
-of daylight. This became even more important as the days became
-shorter through October and November - one important downside
+of daylight. This became even more important as the days got
+shorter through October and November - an important downside
 of the late-season SOBO experience. As I lost daylight I almost always hiked for an 
-hour or two in the dark in the morning. I disliked hiking in the dark
-in the evening but sometimes it was necessary to reach a suitable campsite.
+hour or two in the dark in the morning. I disliked hiking after dark
+in the evening but sometimes found it necessary in order to reach a suitable campsite.
 I found that breaking camp in the dark in the morning was *way* easier
-than making camp in the dark at night - thus the morning bias. I 
+than making camp in the dark at night - thus my morning bias. I 
 particularly hated coming into a tent/shelter site in the dark and 
 not being able to quickly locate the water source and/or bear box.
 
 Mornings were my favorite part of the day. I particularly liked
-starting early and getting on top of a clear summit for sunrise.
-No better way to start the day.
+starting early and getting on top of a clear summit for sunrise
+and a hot breakfast. No better way to start the day!
 
 I took a 30 minute break at lunch. I tried to avoid any other significant
 breaks during the day, aside from collecting water. I tried to eat snacks/drink water while moving as much as possible.
@@ -273,7 +275,7 @@ at a place with good sun exposure.
 
 I took the steep uphills and steep downhills very slowly. 
 
-My "planning pace" for a typical day's milestones was 2.5 miles per hour. 
+My "planning pace" for a typical day was 2.5 miles per hour. 
 There were very few days that ended up faster/slower than that pace.
 
 I tried to avoid setting my daily mileage goal (i.e. campsite for the night)
@@ -812,7 +814,7 @@ dare pull it out.
 I traveled with my phone in low power and airplane modes at all times.
 
 I am a Verizon mobile cellular subscriber. I had very little mobile cellular coverage in Maine. After Maine the coverage was quite
-good, particularly when I was at high points. I would estimates that 
+good, particularly when I was at high points. I would estimate that 
 I had at least one bar of mobile service (enough to make a call) at
 75% of the campsites that I stayed at. When the cellular network 
 was not available I was able to use the satellite text feature 
