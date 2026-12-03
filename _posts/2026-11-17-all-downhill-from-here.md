@@ -306,6 +306,25 @@ that would inevitably come up on trail. :-)
 
 I tried hard to avoid injury/illness. Both can cost days off trail.
 
+I was passing SOBOs pretty consistently in the second part 
+of my trip, but not passing very quickly. I ended up camping 
+with a few different hikers/groups on consecutive nights before
+we naturally separated. Camping with familiar people is a lot
+of fun and is great for the mental state.
+
+A few times I was asked whether my Thanksgiving deadline was
+adding unnecessary pressure or making the trip feel hurried.
+The answer to both questions was "no" - I didn't feel rushed
+nor do I feel like I missed anything along the way. I remember 
+one situation when a guy asked 
+me some variation of that question after he had slept late 
+and missed an amazing sunrise that I had seen that morning. It
+seemed ironic. This is 
+a personal thing that everyone will have a different take on,
+but I felt like the physical challenge of trying to push 
+the pace a bit was fun and broke up the monotony of the 
+trip a bit. 
+
 You'll hear this advice often and it's true: "fast" hikers don't walk
 fast, they just walk for more hours.
 
@@ -499,7 +518,7 @@ most dangerous, probably because I didn't always approach these
 places with the same care as the "real trail."
 * I found that listening to music/podcasts/books could distract me
 from being careful about footing. I needed to walk in silence in very 
-uneven/tangled terrain. This is a classic "walking a chewing gum at the same time" problem. When the treadway became easier in the south
+uneven/tangled terrain. This is the classic "walking and chewing gum at the same time" problem. When the treadway became easier in the south
 I was able to listen to audio books more safely.
 
 Giardia, food poisoning, and lyme disease are real threats 
