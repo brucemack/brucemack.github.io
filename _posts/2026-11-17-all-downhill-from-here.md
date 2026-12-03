@@ -800,7 +800,9 @@ a "just in case" clothing item, it may be better to suffer a few
 times on your trip than to carry something that you only use a few times.
 **NOTE: This strategy assumes that you are being very careful about keeping
 your sleeping clothes/quilt dry at all times - those are your emergency
-backup in case of extreme conditions.**
+backup in case of extreme conditions.** Suffering from time to time is 
+acceptable,
+getting yourself into a hypothermic situation is not. 
 * Once I started climbing I was warm almost no matter what. The extra
 clothing was mostly only relevant for the short amount of time I was
 on lunch break, parking in the evening, or packing up in the morning.
