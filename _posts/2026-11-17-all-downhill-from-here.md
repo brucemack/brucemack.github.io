@@ -768,7 +768,7 @@ loose 5 pounds from your pack.
 Clothing
 --------
 
-I didn't do anything very complicated here. A new notes touching on some of the more debated points:
+I didn't do anything very complicated here. A few notes touching on some of the more debated points:
 
 * I wore trail runners the whole way. Topo Terraventure 5. I went
 through 4 pairs.
@@ -777,7 +777,7 @@ only 6 river crossings that required wading (a few at least knee deep).
 I just got my hiking shoes wet. In my view the weight of a second pair
 of shoes wasn't worth it.
 * I had three pairs of socks: one long (crew) pair of Injini trail socks for normal
-hiking, one short (no-show) pair of Injini trail socks as a back-up,
+hiking, one short (no-show) pair of Injinji trail socks as a back-up,
 and one pair of thick/long wool socks for sleeping. I didn't use sock liners. I 
 found that the Injinji toe socks did a great job of preventing blisters
 when dry.
@@ -786,13 +786,21 @@ I switched to a Smartwool merino long-sleeve shirt.
 * I hiked in shorts the whole trip, even in the south where it was below
 freezing. The few times I was really cold I just put on my rain pants. I don't
 like hiking pants for a number of reasons.
-* The only persistent problem I had in the south was cold fingers.
+* I had a base layer shirt, base layer bottoms, and pair
+of wool socks for sleeping. In VA I added 
+a wool balaclava (Wallmart) and in Hot Springs a second base layer
+shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items stayed in my nylofume bag and were used for sleeping only.
+* The only persistent problem I had was cold fingers in the south,
+particularly when it was wet out.
 
 General notes about clothing: 
 * Every item of clothing you have 
 needs to be carried up ~464,000 feet of gain. When considering
-a "just in case" item of clothing, it may be better to suffer a few 
+a "just in case" clothing item, it may be better to suffer a few 
 times on your trip than to carry something that you only use a few times.
+**NOTE: This strategy assumes that you are being very careful about keeping
+your sleeping clothes/quilt dry at all times - those are your emergency
+backup in case of extreme conditions.**
 * Once I started climbing I was warm almost no matter what. The extra
 clothing was mostly only relevant for the short amount of time I was
 on lunch break, parking in the evening, or packing up in the morning.
