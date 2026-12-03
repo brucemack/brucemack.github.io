@@ -797,7 +797,7 @@ General notes about clothing:
 * Every item of clothing you have 
 needs to be carried up ~464,000 feet of gain. When considering
 a "just in case" clothing item, it may be better to suffer a few 
-times on your trip than to carry something that you only use a few times.
+times on your trip than to carry something that you only wear a few times.
 **NOTE: This strategy assumes that you are being very careful about keeping
 your sleeping clothes/quilt dry at all times - those are your emergency
 backup in case of extreme conditions.** Suffering from time to time is 
