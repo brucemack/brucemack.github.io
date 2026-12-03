@@ -793,7 +793,8 @@ shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items st
 * The nice folks at [Outdoor 76](https://www.outdoor76.com/) in 
 Franklin, NC gave me
 a free AT neck gaiter when I was in buying a can of isobutane. That
-was a great/timely as it got colder down south.
+was a great/timely/versatile item as it got colder down south, I wore it 
+continuously south of Franklin.
 * The only persistent problem I had was cold fingers in the south,
 particularly when it was wet out.
 
