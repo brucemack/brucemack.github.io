@@ -787,10 +787,9 @@ I switched to a Smartwool merino long-sleeve shirt.
 * I hiked in shorts the whole trip, even in the south where it was below
 freezing. The few times I was really cold I just put on my rain pants. I don't
 like hiking pants for a number of reasons.
-* I had a base layer shirt, base layer bottoms, and pair
-of wool socks for sleeping. In VA I added 
-a wool balaclava (Wallmart) and in Hot Springs a second base layer
-shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items stayed in my nylofume bag and were used for sleeping only.
+* I had a base layer shirt and base layer bottoms for sleeping. In VA I added 
+a wool balaclava (Wallmart) and a pair of wool socks. In Hot Springs, NC (pre-Smokies) I added a second base layer
+shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items stayed in my nylofume bag and were used **for sleeping only**.
 * The only persistent problem I had was cold fingers in the south,
 particularly when it was wet out.
 
