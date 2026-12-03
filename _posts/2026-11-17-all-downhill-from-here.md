@@ -790,6 +790,10 @@ like hiking pants for a number of reasons.
 * I had a base layer shirt and base layer bottoms for sleeping. In VA I added 
 a wool balaclava (Wallmart) and a pair of wool socks. In Hot Springs, NC (pre-Smokies) I added a second base layer
 shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items stayed in my nylofume bag and were used **for sleeping only**.
+* The nice folks at [Outdoor 76](https://www.outdoor76.com/) in 
+Franklin, NC gave me
+a free AT neck gaiter when I was in buying a can of isobutane. That
+was a great/timely as it got colder down south.
 * The only persistent problem I had was cold fingers in the south,
 particularly when it was wet out.
 
@@ -803,11 +807,10 @@ your sleeping clothes/quilt dry at all times - those are your emergency
 backup in case of extreme conditions.** Suffering from time to time is 
 acceptable,
 getting yourself into a hypothermic situation is not. 
-* Once I started climbing I was warm almost no matter what. The extra
-clothing was mostly only relevant for the short amount of time I was
+* Regarding cold mornings or cold days in the south: once I 
+started climbing I was warm almost no matter what. Beanies, mid-layers, puffy jackets, and wind pants were only relevant for the short amount of time I was
 on lunch break, parking in the evening, or packing up in the morning.
-As long as I was either moving or in my sleeping quilt I was almost
-always comfortable.
+As long as I was either moving or in my sleeping quilt I was comforable.
 
 Electronics
 -----------
