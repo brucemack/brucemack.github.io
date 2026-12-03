@@ -904,13 +904,13 @@ yourself an extra night or two so you can avoid a really bad weather
 day on the mountain.
 * The Presidential Traverse across the White Mountains. This is 
 probably the trickiest part of the trail to manage because you have essentially two days of hiking above tree line
-(north side of Madison over to Pierce). Start looking at the weather
+(north side of Madison all the way over to Pierce). Start looking at the weather
 a few days before and either speed up or slow down to get yourself into a 
 good window. Avoid any days with thunderstorms in the forecast. Other factors to consider: the AMC huts require
 reservations and money, the "work for stay" at the AMC huts is tricky 
 during busy days, there are several RMC shelters around the
 Presidential Traverse but all are at considerably lower elevations
-requireing a big down/up to get off/on.
+requiring a big down/up day to get off/on.
 * The Franconia and Saddleback Ridges should not be underestimated in bad weather, especially thunderstorms. 
 
 Everything else is doable in bad weather, **just be ready for a 
