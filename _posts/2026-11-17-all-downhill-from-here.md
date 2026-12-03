@@ -887,6 +887,39 @@ learning this the hard way I set my alarm during phone charging. The Nitecore
 headlamp does not have this problem - it stops drawing power
 as soon as it is fully charged.
 
+Things to Watch Out For
+-----------------------
+
+I hiked SOBO from mid-July to mid-November. **Your situation may be
+much different at other times of the year.** There were only a few
+places where I think the trail presents some serious weather-related
+danger:
+
+* Katahdin during rain, high winds, or in dense cloud cover. This is particularly relevant
+for navigating the exposed Gateway section which would be extremely
+dangerous when wet. I am also reminded of the story of [Don Fendler](https://www.amazon.com/Lost-Mountain-Maine-Donn-Fendler/dp/068811573X/ref=monarch_sidesheet_title) who got lost on the top of Katahdin in 
+dense fog - something that can easily happen given the lack of landmarks
+up on the "table land" headed to the summit. I would suggest getting
+yourself an extra night or two so you can avoid a really bad weather 
+day on the mountain.
+* The Presidential Traverse across the White Mountains. This is 
+probably the trickiest part of the trail to manage because you have essentially two days of hiking above tree line
+(north side of Madison over to Pierce). Start looking at the weather
+a few days before and either speed up or slow down to get into a 
+good window. Avoid any days with thunderstorms in the forecast. Other factors to consider: the AMC huts require
+reservations and money, the "work for stay" at the AMC huts is tricky 
+during busy days, there are several RMC shelters around the
+Presidential Traverse but all are at considerably lower elevations
+requireing a big down/up to get off/on.
+* Franconia Ridge should not be underestimated in bad weather.
+
+Everything else is doable in bad weather, **just be ready for a 
+much slower pace**. Fear-mongering notwithstanding, I went over
+the Bigelows and down the Mahoosuc Arm 
+in pouring rain (not on the same day!) and didn't feel like I was 
+doing anything unreasonably dangerous. In both cases I needed to move very 
+slowly/carefully. 
+
 Random Tips
 -----------
 
