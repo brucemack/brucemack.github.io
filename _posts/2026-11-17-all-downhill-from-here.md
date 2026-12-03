@@ -808,10 +808,10 @@ your sleeping clothes/quilt dry at all times - those are your emergency
 backup in case of extreme conditions.** Suffering from time to time is 
 acceptable,
 getting yourself into a hypothermic situation is not. 
-* Regarding cold mornings or cold days in the south: once I 
-started climbing I was warm almost no matter what. Beanies, mid-layers, puffy jackets, and wind pants were only relevant for the short amount of time I was
+* Regarding cold mornings in the north or cold days in the south: once I 
+started climbing I was warm almost no matter what. Beanies, mid-layers, puffy jackets, and rain pants were only relevant for the short amount of time I was
 on lunch break, parking in the evening, or packing up in the morning.
-As long as I was either moving or in my sleeping quilt I was comforable.
+As long as I was either moving or in my sleeping quilt I was comfortable.
 
 Electronics
 -----------
@@ -896,7 +896,7 @@ places where I think the trail presented some serious weather-related
 danger:
 
 * Katahdin during rain, high winds, or in dense cloud cover. This is particularly relevant
-for navigating the exposed Gateway section which would be extremely
+for navigating the exposed Gateway section of the Hunt Trail which would be extremely
 dangerous when wet. I am also reminded of the story of [Don Fendler](https://www.amazon.com/Lost-Mountain-Maine-Donn-Fendler/dp/068811573X/ref=monarch_sidesheet_title) who got lost on the top of Katahdin in 
 dense fog - something that can easily happen given the lack of landmarks
 up on the "table land" headed to the summit. I would suggest getting
