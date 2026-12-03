@@ -757,10 +757,6 @@ fragile sleeping pad from shelter floors. Also a great sit/nap pad.
 Other:
 * I used a MSR Pocket Rocket 2 stove.
 * I used a Toaks 750mL titanium cooking pot.
-* To answer a common question: no, I didn't bring camp shoes. There were 
-only 6 river crossings that required wading (a few at least knee deep).
-I just got my hiking shoes wet. In my view the weight of a second pair
-of shoes wasn't worth it.
 
 I was happy with all gear selections and wouldn't change anything.
 
@@ -768,6 +764,40 @@ I see a lot of people online obsessing about UL and pack weights. As my
 wise son pointed out before one of our trips, it might be more productive to improve
 your diet and loose 5 pounds off your body than to figure out how to 
 loose 5 pounds from your pack.
+
+Clothing
+--------
+
+I didn't do anything very complicated here. A new notes touching on some of the more debated points:
+
+* I wore trail runners the whole way. Topo Terraventure 5. I went
+through 4 pairs.
+* No, I didn't bring camp shoes. There were 
+only 6 river crossings that required wading (a few at least knee deep).
+I just got my hiking shoes wet. In my view the weight of a second pair
+of shoes wasn't worth it.
+* I had three pairs of socks: one long (crew) pair of Injini trail socks for normal
+hiking, one short (no-show) pair of Injini trail socks as a back-up,
+and one pair of thick/long wool socks for sleeping. I didn't use sock liners. I 
+found that the Injinji toe socks did a great job of preventing blisters
+when dry.
+* I wore an REI sun hoodie from Maine to Hot Springs, NC. At Hot Springs
+I switched to a Smartwool merino long-sleeve shirt.
+* I hiked in shorts the whole trip, even in the south where it was below
+freezing. The few times I was really cold I just put on my rain pants. I don't
+like hiking pants for a number of reasons.
+* The only persistent problem I had in the south was cold fingers.
+
+General notes about clothing: 
+* Every item of clothing you have 
+needs to be carried up ~464,000 feet of gain. When considering
+a "just in case" item of clothing, it may be better to suffer a few 
+times on your trip than to carry something that you only use a few times.
+* Once I started climbing I was warm almost no matter what. The extra
+clothing was mostly only relevant for the short amount of time I was
+on lunch break, parking in the evening, or packing up in the morning.
+As long as I was either moving or in my sleeping quilt I was almost
+always comfortable.
 
 Electronics
 -----------
@@ -861,6 +891,7 @@ into town.
 * Practice unpacking and packing while zipped completely into your
 tent. Being able to do this quickly and efficiently during rain 
 is valuable so get your reps when its dry.
+
 
 ![AT](/assets/images/IMG_2069.jpg)
 
