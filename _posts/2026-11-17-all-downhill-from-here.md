@@ -61,6 +61,7 @@ snowfalls in the south.
 * Once you hit Vermont the large crowds are gone.
 * Once you hit Massachusetts you are often alone.
 * Great fall colors for most of the trip.
+* River crossings are pretty mellow in late summer/fall.
 * SOBO is faster. It's not a coincidence that AT FKTs are usually set going south.
 * The trail was meant to be hiked SOBO. It's not a coincidence that the rock at the start 
 of the approach trail at Amicalola Falls says "AT Maine to Georgia."
@@ -773,7 +774,7 @@ I didn't do anything very complicated here. A few notes touching on some of the 
 * I wore trail runners the whole way. Topo Terraventure 5. I went
 through 4 pairs.
 * No, I didn't bring camp shoes. There were 
-only 6 river crossings that required wading (a few at least knee deep).
+only 8 river crossings that required wading (a few at least knee deep).
 I just got my hiking shoes wet. In my view the weight of a second pair
 of shoes wasn't worth it.
 * I had three pairs of socks: one long (crew) pair of Injini trail socks for normal
