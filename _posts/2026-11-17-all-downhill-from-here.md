@@ -323,7 +323,7 @@ seemed ironic. This is
 a personal thing that everyone will have a different take on,
 but I felt like the physical challenge of trying to push 
 the pace a bit was fun and broke up the monotony of the 
-trip a bit. 
+trip. 
 
 You'll hear this advice often and it's true: "fast" hikers don't walk
 fast, they just walk for more hours.
