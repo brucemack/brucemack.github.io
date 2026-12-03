@@ -911,7 +911,7 @@ reservations and money, the "work for stay" at the AMC huts is tricky
 during busy days, there are several RMC shelters around the
 Presidential Traverse but all are at considerably lower elevations
 requireing a big down/up to get off/on.
-* The Franconia Ridge should not be underestimated in bad weather.
+* The Franconia and Saddleback Ridges should not be underestimated in bad weather, especially thunderstorms. 
 
 Everything else is doable in bad weather, **just be ready for a 
 much slower pace**. Fear-mongering notwithstanding, I went over
