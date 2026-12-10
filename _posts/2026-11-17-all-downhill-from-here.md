@@ -256,8 +256,7 @@ to land at an important waypoint (i.e. reaching a store/restaurant before closin
 a day ahead of schedule just because, etc.).
 
 My longest "normal" day (i.e. repeatable) was 33 miles. I think that
-day was going into the dining room at the Big Meadows Lodge in  
-Shenandoah National Park. The nice dinner made it all worthwhile.
+day was going into the dining room at the Big Meadows Lodge in Shenandoah National Park. The nice dinner made it all worthwhile.
 
 My longest 24-hour period was logged during the AT Four-State
 Challenge across PA/MD/WV/VA. I did 48 miles that day but needed to
@@ -598,6 +597,7 @@ through the day.
   - Freeze-dried blueberries
 * Most lunches:
   - Tuna or chicken packet
+  - Block of cheese
   - Mayo
   - Cholula hot sauce
   - Tortilla
