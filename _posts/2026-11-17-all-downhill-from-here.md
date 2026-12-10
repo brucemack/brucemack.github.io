@@ -58,7 +58,9 @@ part of the summer.
 * If you move quickly, you should be able to finish before significant
 snowfalls in the south.
 * The hardest part of the trail gets finished early.
-* Once you hit Vermont the large crowds are gone.
+* There is much less competition for shelter/tent spots.
+By July the NOBO bubble has been completely thinned out.
+* Once you hit Vermont any NOBO crowds are gone.
 * Once you hit Massachusetts you are often alone.
 * Great fall colors for most of the trip.
 * River crossings are pretty mellow in late summer/fall.
