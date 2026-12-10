@@ -93,6 +93,17 @@ be a particularly hard thing to navigate. And the leaves
 cover rocks, roots, and other treadway dangers, so you need
 to be even more careful than usual.
 * The seasonal hostels start to close at the end of October.
+* "Trail magic," at least as it manifests itself through big
+setups with tents/grills/tables/chairs at road
+crossings, is infrequent in the latter half of the SOBO
+season. That's a NOBO
+luxury. :-) This isn't a knock on the trail angels - it  
+shouldn't be surprising that people don't want to be
+spending time cooking elaborate 3-course 
+breakfasts at a point in the season when there are only 
+a handful of hikers left in each state. Huge shout-out to [Jinx](https://www.instagram.com/jinxhikes/) who was setup near
+the 501 crossing in PA and gave be a Mountain Dew and a
+few bags of Doritos.
 
 Preparation Notes
 -----------------
@@ -240,7 +251,7 @@ I did my first 20 mile day in Vermont. There were a few very smooth
 days in eastern Vermont (farm country) where I started to test my legs
 to see what was possible.
 
-By the time I hit Massachusetts I as comfortable walking 20-25 miles 
+By the time I hit Massachusetts I was comfortable walking 20-25 miles 
 per day.  Further south I started to make a few 30-mile days when needed
 to land at an important waypoint (i.e. reaching a store/restaurant before closing, meeting a shuttle driver on time, getting to a town
 a day ahead of schedule just because, etc.).
