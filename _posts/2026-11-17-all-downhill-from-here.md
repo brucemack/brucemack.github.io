@@ -97,8 +97,7 @@ to be even more careful than usual.
 setups with tents/grills/tables/chairs at road
 crossings, is infrequent in the latter half of the SOBO
 season. That's a NOBO
-luxury. :-) This isn't a knock on the trail angels - it  
-shouldn't be surprising that people don't want to be
+luxury. :-) This isn't a knock on the trail angels - it shouldn't be surprising that people don't want to be
 spending time cooking elaborate 3-course 
 breakfasts at a point in the season when there are only 
 a handful of hikers left in each state. Huge shout-out to [Jinx](https://www.instagram.com/jinxhikes/) who was setup near
