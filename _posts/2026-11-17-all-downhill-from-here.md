@@ -770,7 +770,8 @@ during a few bad rain storms.
 tent is very small, just barely large enough for a 5' 11" hiker. I 
 was comfortable and dry for the entire hike. Condensation was a problem, 
 as it would be for any single-wall tent design. The foot box of my 
-sleeping quilt was wet almost every morning. It was important to 
+sleeping quilt was wet almost every morning. To minimize
+condensation it was important to 
 keep both vestibule flaps open at all times to maintain good airflow, except during rain.
 * Enlightened Equipment Revelation 20 quilt. I switched to the 0 
 degree version in Hot Springs, NC. I don't think I was in danger
@@ -937,10 +938,15 @@ probably the trickiest part of the trail to manage because you have essentially 
 a few days before and either speed up or slow down to get yourself into a 
 good window. Avoid any days with thunderstorms in the forecast. Other factors to consider: the AMC huts require
 reservations and money, the "work for stay" at the AMC huts is tricky 
-during busy days, there are several RMC shelters around the
+during busy days. There are several RMC (Randolph) shelters around the
 Presidential Traverse but all are at considerably lower elevations
-requiring a big down/up day to get off/on.
+requiring a big down/up day to get off/on. The RMC hut called
+The Perch seemed to be the most relevant bail-out spot on the 
+Presedential Traverse but I didn't visit it.
 * The Franconia and Saddleback Ridges should not be underestimated in bad weather, especially thunderstorms. 
+* The highlands in the south (Grayson, Roan, Max Patch) are
+exposed for long enough that you should avoid them 
+when there is lightning in the area. 
 
 Everything else is doable in bad weather, **just be ready for a 
 much slower pace**. Fear-mongering notwithstanding, I went over
