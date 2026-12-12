@@ -446,10 +446,12 @@ tent locations/orientations that are reasonably flat.
 I used a trekking pole tent. There is a long-running debate about
 trekking-pole tents vs. "free-standing" tents on the trail. For
 what it's worth, I didn't have any problems finding sites that
-I could pitch on. The one-person tent is cramped for sure. However,
+I could pitch on. I'll admit, a trekking pole tent didn't work
+well on wooden tent platforms, but I only got forced into that
+situation a few times. The one-person tent was cramped for sure. However,
 one important advantage of the one-person tent is that
-it can be pitched in a very small spot - often times in a spot
-that wouldn't be usable by someone with a more common two-person tent. I also liked having one of my poles free in case I needed
+it could be pitched in a very small spot - often times in a spot
+that wasn't usable by someone with a more common two-person tent. I also liked having one of my poles free in case I needed
 to get up at night or needed to fend off an animal attack. :-) I always had options.
 
 I stealth-camped (i.e. random spot in the woods) about 25 nights. This
