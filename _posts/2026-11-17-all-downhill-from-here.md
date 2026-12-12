@@ -742,7 +742,7 @@ through the day.
   - Cheese
   - Fritos
 
-I did eat quite a bit of ramen. However, I couldn't stomach powered mashed potatoes so Ramen Bombs weren't on the menu.
+I did eat quite a bit of ramen. However, I couldn't stomach powdered mashed potatoes so Ramen Bombs weren't on my menu.
 
 I know a lot of people on trail were having problems getting
 tired of the same food every day. This didn't bother me
