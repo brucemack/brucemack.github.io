@@ -584,6 +584,9 @@ for late-season SOBOs, but Noro is a real issue on trail.
 You are using more gas, but it's worth avoiding illness.
 * I used bug-spray (Sawyer Picaridan) to avoid lyme disease. I've heard that DEET is more effective, but that it also dissolves the material that hiking gear is made from.
 
+354 people were killed in auto accidents in my home state (MA) in 2025.
+Statistically, hiking the AT is way safer than driving your car around.
+
 The Mental Game
 ---------------
 
