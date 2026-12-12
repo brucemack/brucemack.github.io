@@ -28,12 +28,12 @@ Overview
 I'm going to assume that you know what the Appalachian Trail 
 is about. I hiked southbound (SOBO) starting on July 20 and finished on November 17, 2026. The Trail was 2,197.7 miles long in 2026. I also hiked for 
 a few days in the north prior to my official start (about 50 miles) and did the AT 
-approach trail in Amicalola State Park in the south after my official finish (about 9 miles). So my total mileage was around 2,260. My hike lasted around 130 days.
+approach trail in Amicalola State Park in Georgia after my official finish (about 9 miles). So my total mileage was around 2,260. My hike lasted around 130 days.
  
-I averaged around 17.5 miles per day. I took 10 days off. My daily
+I averaged around 17.5 miles per day. I took 10 days off. My average daily
 mileage started around 10-12 miles per day and ended around 25 miles per day.
 
-There were a few really bad days on trail, but generally speaking I enjoyed
+I was very lucky to have had the opportunity to walk away from all responsibilities of life for four months. There were a few really bad days on trail, but generally speaking I enjoyed
 every minute of this adventure. I would strongly encourage everyone to 
 give it a try. The AT will change you.
 
