@@ -254,7 +254,7 @@ days in eastern Vermont (farm country) where I started to test my legs
 to see what was possible.
 
 By the time I hit Massachusetts I was comfortable walking 20-25 miles 
-per day.  Further south I started to make a few 30-mile days when needed
+per day.  Further south marathon days (26 miles) were common and I started to make a few 30-mile days when needed
 to land at an important waypoint (i.e. reaching a store/restaurant before closing, meeting a shuttle driver on time, getting to a town
 a day ahead of schedule just because, etc.).
 
