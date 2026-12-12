@@ -33,7 +33,7 @@ approach trail in Amicalola State Park in Georgia after my official finish (abou
 I averaged around 17.5 miles per day. I took 10 days off. My average daily
 mileage started around 10-12 miles per day and ended around 25 miles per day.
 
-I was very lucky to have had the opportunity to walk away from all responsibilities of life for four months. There were a few really bad days on trail, but generally speaking I enjoyed
+I was very lucky to have the opportunity to walk away from all responsibilities of life for four months. There were a few really bad days on trail, but generally speaking I enjoyed
 every minute of this adventure. I would strongly encourage everyone to 
 give it a try. The AT will change you.
 
