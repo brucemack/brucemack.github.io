@@ -535,6 +535,9 @@ you'll probably never finish.
 Some pains would go away in the afternoon. This generally meant that I 
 needed to "warm up" that part of my body more carefully.
 
+One word of caution: the "hike through your aches and pains" strategy
+is less effective if you're using pain meds (Tylenol, Motrin, etc.).
+
 I know this will be difficult for some, but I think one of the most
 important things you can do to avoid injury is to hike by yourself.
 When you are hiking alone you can easily slow down when needed to
@@ -565,7 +568,7 @@ are most people won't bother going up to that spot.
 burgers, hotdogs, or pancakes from trail angels. I only took bags
 of chips and/or drinks.
 * Minimized use of the tables at shelters. This is less of an issue
-for late-season SOBOs, but noro is a real issue on trail.
+for late-season SOBOs, but Noro is a real issue on trail.
 * I washed my spoon and pot with boiling water/soap after every meal. 
 You are using more gas, but it's worth avoiding illness.
 * I used bug-spray (Sawyer Picaridan) to avoid lyme disease. I've heard that DEET is more effective, but that it also dissolves the material that hiking gear is made from.
@@ -581,16 +584,16 @@ book is the importance of having a clear "reason why" for your trip before
 you leave. He argues that the novelty of the hiking experience will 
 wear off after a few weeks and, when things get bad, hikers who don't 
 have a strong reason for being on trail will often quit. After all, it's a voluntary 
-activity and there's nothing *really forcing you* to stay out there.
+activity and there's *nothing forcing you* to stay out there.
 Zach goes so far as to suggest that you should write your "why" on a slip of
 paper and carry it on your hike to use as a reminder during the inevitable bad
 days.
 
 I think this is solid advice. That said, I wasn't able to articulate
 a clear reason why I was doing the hike before I left, although I was
-confident that there was a "why" that would reveal itself along the way. Fortunately, when the bad days
-came I never considered quitting. As the trip went on I did
-get more clarity on the reasons why I was hiking.  Things all worked out
+confident that there was a "why" that would reveal itself along the way. As the trip went on I did
+gain more clarity on the reasons why I was hiking. Fortunately, when the bad
+days came I never considered quitting. Things all worked out
 in the end. 
 
 Be cautious about basing your expectations for the trip on YouTube. There
@@ -615,12 +618,12 @@ Here are a few tips for dealing with the mental side of an AT hike:
 * Take preparation/shake-down seriously. Try to avoid doing anything
 for the first time on your actual thru-hike.  
 * Don't plan too far ahead - that can become overwhelming. Just focus on
-getting to the next water source, the next campsite, and the next
+getting yourself to the next water source, the next campsite, and the next
 resupply. Sometimes a plan that goes too far into the future can add 
 pressure to make a bunch of intermediate deadlines. If you have no plan then you're never behind! I'm a bad planner so
 perhaps this is self-serving, but when
 I started planning out a week or two things tended to start 
-derailing.  Just get yourself to the next campsite! I didn't even
+derailing. Just get yourself to the next campsite! I didn't even
 book my flight home until I was less than a week from the finish.
 * Always remember that your situation is temporary. The climb
 will end. The rain will stop. Your gear will dry. The ache in your 
@@ -646,7 +649,8 @@ a good night sleep.
 the AT experience. Don't be surprised and don't over-react in these
 situations. You'll get through it.
 * Having some kind of faith practice (no matter what it is) helps
-a lot.
+a lot. The trip isn't just a bunch of random events, there's a
+reason for everything.
 
 Food
 ----
@@ -815,7 +819,7 @@ during a few bad rain storms.
 tent is very small, just barely large enough for a 5' 11" hiker. I 
 was comfortable and dry for the entire hike. Condensation was a problem, 
 as it would be for any single-wall tent design. The foot box of my 
-sleeping quilt was wet almost every morning. To minimize
+sleeping quilt was wet on many mornings. To minimize
 condensation it was important to 
 keep both vestibule flaps open at all times to maintain good airflow, except during rain.
 * Enlightened Equipment Revelation 20 quilt. I switched to the 0 
@@ -869,7 +873,7 @@ shirt (Brynje) and a pair of possum wool mittens (Zpacks). All of these items st
 Franklin, NC gave me
 a free AT neck gaiter when I was in buying a can of isobutane. That
 was a great/timely/versatile item as it got colder down south, I wore it 
-continuously south of Franklin.
+continuously south of Franklin, NC.
 * The only persistent problem I had was cold fingers in the south,
 particularly when it was wet out.
 
