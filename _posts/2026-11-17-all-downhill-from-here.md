@@ -43,11 +43,12 @@ Choosing My Route
 I hiked southbound (SOBO) starting in Maine. This decision was mostly driven by scheduling.
 I had other trips/family events scheduled for the first part 
 of the summer so my start date needed to be in the second half of July.
-At that point in the year a northbound trip is infeasible. I didn't seriously consider a
+At that point in the year the more traditional northbound (NOBO) trip was infeasible. I didn't seriously consider a
 flip-flop because that is too complicated for a poor planner like
 me. A SOBO journey was the only viable option.
 
-I'm surely biased, but I think late-season SOBO is the best way to hike the AT. This
+The "usual" way to hike the AT is northbound starting in the early
+spring. I'm surely biased, but I think late-season SOBO is the better way to go. This
 is argued endlessly on the internet so I won't reiterate. For me the key
 advantages of a late-season SOBO hike are:
 
@@ -342,7 +343,7 @@ fast, they just walk for more hours.
 Zero Days
 ---------
 
-Zero days are important for recovery, both physical and mental.
+Zero-mileage days are important for recovery, both physical and mental.
 Take your zeroes even if you are trying to move quickly - it pays
 off in the long run. I took 10 full zero days (i.e. no hiking) at these places:
 
@@ -426,21 +427,39 @@ track.
 Nights On Trail
 ---------------
 
-I slept on trail about 95 nights. Most of the time I slept in 
-my tent (Zpacks Solo Plex 1P). I usually camped at an established 
-shelter or tent site because flat tent spots were easier to find 
-in those places. It's very important to find a stopping point that will result
-in a good night sleep. Your body needs sleep to recover from a long 
-day of hiking.
+I slept in the woods about 95 nights. Most of the time I slept in 
+my tent (Zpacks Solo Plex 1P). In took me a few nights to get
+used to this, but once things got rolling I was very tired and
+rarely had trouble getting a good night's sleep on trail. 
 
-I slept in shelters about 8 times:
-* Three nights in the Smokies where it is mandated.
-* The other times during severe whether.
+It's very important to find a stopping point each day that will result
+in a good night sleep. Your body needs sleep to recover from a long 
+day of hiking. I usually camped at an established 
+shelter or tent site because flat tent spots were easier to find 
+in those places. 
+
+The bad nights I had were usually caused by
+sloped tent sites. After a while you get good at finding
+tent locations/orientations that are reasonably flat.
+
+I used a trekking pole tent. There is a long-running debate about
+trekking-pole tents vs. "free-standing" tents on the trail. For
+what it's worth, I didn't have any problems finding sites that
+I could pitch on. The one-person tent is cramped for sure. However,
+one important advantage of the one-person tent is that
+it can be pitched in a very small spot - often times in a spot
+that wouldn't be usable by someone with a more common two-person tent. I also liked having one of my poles free in case I needed
+to get up at night or needed to fend off an animal attack. :-) I always had options.
 
 I stealth-camped (i.e. random spot in the woods) about 25 nights. This
 generally happened in cases where I was too tired to make it to a 
 more established site or when an exceptionally good spot was seen
 along the trail.
+
+I slept in shelters about 8 times:
+* Three nights in the Smokies where it is mandated by the
+National Park Service.
+* The other times during severe whether.
 
 I don't have a philosophical problem with the AT shelters, but I generally
 got better sleep in my tent due to reduced concerns about drifters,
@@ -551,6 +570,84 @@ for late-season SOBOs, but noro is a real issue on trail.
 You are using more gas, but it's worth avoiding illness.
 * I used bug-spray (Sawyer Picaridan) to avoid lyme disease. I've heard that DEET is more effective, but that it also dissolves the material that hiking gear is made from.
 
+The Mental Game
+---------------
+
+Many have said this before: a multi-month hiking trip is more
+mental than physical. I would completely agree. 
+
+One of the things that Zach Davis stresses in his _Appalachian Trials_
+book is the importance of having a clear "reason why" for your trip before 
+you leave. He argues that the novelty of the hiking experience will 
+wear off after a few weeks and, when things get bad, hikers who don't 
+have a strong reason for being on trail will often quit. After all, it's a voluntary 
+activity and there's nothing *really forcing you* to stay out there.
+Zach goes so far as to suggest that you should write your "why" on a slip of
+paper and carry it on your hike to use as a reminder during the inevitable bad
+days.
+
+I think this is solid advice. That said, I wasn't able to articulate
+a clear reason why I was doing the hike before I left, although I was
+confident that there was a "why" that would reveal itself along the way. Fortunately, when the bad days
+came I never considered quitting. As the trip went on I did
+get more clarity on the reasons why I was hiking.  Things all worked out
+in the end. 
+
+Be cautious about basing your expectations for the trip on YouTube. There
+are some very informative YouTubers/vloggers on the AT, but I feel
+like most videos focus on the exciting/entertaining parts of the hike
+while skipping the boring/painful/uncomfortable/dangerous parts. The pictures
+that I took of my own trip have this same bias. If nothing else,
+I didn't want to get my phone wet by taking a picture in the pouring 
+rain!
+
+On the other side of this, don't base you expectations on the 
+famous book called _A Walk in the Woods_ by Bill Bryson. Bryson
+is a great author and his book is certainly entertaining in
+places, but it paints an overly negative picture of the experience.
+This shouldn't be surprising - stories of struggle and mishap 
+are entertaining and Bill is trying to sell books (and movie tickets).
+I read the first eight chapters but put it down after he started
+skipping miles in the Smokies. Not worth the time.
+
+Here are a few tips for dealing with the mental side of an AT hike:
+
+* Take preparation/shake-down seriously. Try to avoid doing anything
+for the first time on your actual thru-hike.  
+* Don't plan too far ahead - that can become overwhelming. Just focus on
+getting to the next water source, the next campsite, and the next
+resupply. Sometimes a plan that goes too far into the future can add 
+pressure to make a bunch of intermediate deadlines. If you have no plan then you're never behind! I'm a bad planner so
+perhaps this is self-serving, but when
+I started planning out a week or two things tended to start 
+derailing.  Just get yourself to the next campsite! I didn't even
+book my flight home until I was less than a week from the finish.
+* Always remember that your situation is temporary. The climb
+will end. The rain will stop. Your gear will dry. The ache in your 
+leg will subside (or at least move to the other leg). You'll meet 
+another hiker soon. You'll be in town soon. Hang in there, the
+problem will pass.
+* I tried to avoid checking on my mileage an/or elevation
+during the day. Constant checking of progress makes the day drag.
+* Text chains with family, classmates, friends back home, and 
+other hikers on the trail provided a big morale boost. 
+* Stretch mileage goals like the Four-State Challenge, the Connecticut 
+Challenge, or just trying to beat your previous mileage record are fun ways to break up the routine of the trip.
+* Always introduce yourself to others at the shelters/campsites and
+make an effort to eat dinner with the group. Your fellow hikers
+are a blessing. The human contact (even
+with hikers that you know you'll never see again) will help you
+to maintain your sanity.
+* Things always seemed more serious at night when I was tired.
+Nine times out of ten everything was great the next morning after 
+a good night sleep.
+* Be honest with yourself before leaving on your hike: **some days
+(or weeks) on trail are really going to suck.** That's just part of 
+the AT experience. Don't be surprised and don't over-react in these
+situations. You'll get through it.
+* Having some kind of faith practice (no matter what it is) helps
+a lot.
+
 Food
 ----
 
@@ -571,7 +668,7 @@ Woodstock, VT. After two ice creams and a donut I felt like superman. I walked a
 
 Food carry is a fine balance. Too little and you need to stop in town 
 constantly. Too much and you're too heavy to hike. I found the sweet spot for me was between three and four days of carry. There were some places
-(100 Mile Wilderness, Smokies, NJ) where 6 days was required due 
+(100 Mile Wilderness, Great Smoky Mountains, NJ) where 6 days was required due 
 to lack of resupply options.
 
 I resupplied from stores about half the time and received supply boxes about half the time. I really liked the resupply boxes because of their
@@ -584,12 +681,40 @@ gave me some more energy for hiking during the afternoon.
 
 I alternated between packaged backpacking meals (Mountain House, Peak, etc.) and homemade bags of dried food.
 
+I know this is counter-cultural, but I carried a bear canister (BV450) most of the trip. It's heavy, but I would do the same
+again. It was very nice not to be fooling around with marginal bear
+hangs at night after a long day of hiking. I slept better not having to
+worry about bears/mice/critters. There were even places in the south where I don't
+think there were any suitable branches for bear hangs, especially in 
+the dense rhododendron forests.
+
+On the longer food carries (>4 days) I couldn't fit everything
+in the bear canister so I did carry a small DCF food bag, a string,
+a rock sack, and the metal clip needed for a PCT bear hang. Most
+of the time this was unused gear.
+
+Ironically, I sent my bear canister home before entering GA. Now
+GA is the only state that requires them to be carried at all times.
+
+I carried a stove and cooked hot meals for all breakfasts and dinners. To
+me, the extra weight was well worth it. A hot meal is good for your
+mental health, especially on a cold and/or rainy day. Resupplying isobutane canisters
+on the trail was very easy.
+
+I was getting 5 days out of each isobutate canister comfortably.
+Two hot meals per day, including dish washing.
+
 Random food notes:
+* I was carrying a bear canister (BV450) so space was limited.
+* But remember that your food for the first day will be consumed
+so it doesn't need to fit into the canister.
+* On a four-day carry I assumed that dinner on day #4 would be eaten in town, so I was only carrying three dinners.
 * I had very good luck using the [Greenbelly Meals 2Go](https://www.greenbelly.co/) snacks. 700 calories in one shot in the afternoon.
-* I ate a lot of Snickers bars.
+* I ate a lot of Snickers bars. Too many.
 * I ate a lot of Cliff Builder protein bars.
 * I ate a lot of fig bars.
-* I ate a lot of Carnation Breakfast Essentials.
+* I ate a lot of Carnation Breakfast Essentials, usually
+dumped into my oatmeal.
 * It's better to eat small amounts at a time continuously 
 through the day.
 * My favorite homemade breakfast packet:
@@ -600,32 +725,23 @@ through the day.
 * Most lunches:
   - Tuna or chicken packet
   - Block of cheese
-  - Mayo
-  - Cholula hot sauce
-  - Tortilla
+  - 2 mayo packets
+  - 2 Cholula hot sauce packets
+  - Tortilla or pita or Naan
 * My favorite homemade dinner packet (ala Andrew Skurka):
   - Freeze dried refried beans
   - Rice 
   - Taco seasoning
   - Cheese
-  - Chips
+  - Fritos
+
+I did eat quite a bit of ramen. However, I couldn't stomach powered mashed potatoes so Ramen Bombs weren't on the menu.
+
+I know a lot of people on trail were having problems getting
+tired of the same food every day. This didn't bother me
+too much. 
 
 Whenever in town I forced myself to eat a lot. Seriously.
-
-I carried a bear canister (BV450) most of the trip. I would do the same
-again. It was very nice not to be fooling around with marginal bear
-hangs at night after a long day of hiking. I slept better not having to
-worry about mice/critters. There were places in the south where I don't
-think there were any suitable branches for bear hangs, especially in 
-the dense rhododendron forests.
-
-Ironically, I sent my bear canister home just before entering GA. Now
-GA is the only state that requires them to be carried at all times.
-
-I carried a stove and cooked hot meals for all breakfasts and dinners. To
-me, the extra weight was well worth it. A hot meal is good for your
-mental health, especially on a cold and/or rainy day. Resupplying isobutane canisters
-on the trail was very easy.
 
 All this said, I was under-caloried and lost about 40 pounds during 
 my trip. Not ideal.
@@ -675,79 +791,6 @@ the bottled water from caches.
 
 Once it gets cold, don't forget to sleep with your water filter and carry it on your
 body. A Sawyer filter that has frozen is ineffective.
-
-The Mental Game
----------------
-
-Many have said this before: a multi-month hiking trip is more
-mental than physical. I would generally agree. 
-
-One of the things that Zach Davis stresses in his _Appalachian Trials_
-book is the importance of having a clear "reason why" for your trip before 
-you leave. He argues that the novelty of the hiking experience will 
-wear off after a few weeks and, when things get bad, hikers who don't 
-have a strong reason for being on trail will often quit. It's a voluntary 
-activity and there's nothing *really forcing you* to stay out there.
-Zach goes so far as to suggest that you should write your "why" on a slip of
-paper and carry it on your hike to use as a reminder during the inevitable bad
-days.
-
-I think this is solid advice. That said, I wasn't able to articulate
-a clear reason why I was doing the hike before I left, although I was pretty 
-confident that there was a "why" that would reveal itself along the way. Fortunately, when the bad days
-came I never considered quitting. As the trip went on I did
-get more clarity on the reasons why I was hiking.  Things all worked out
-in the end. 
-
-Be cautious about basing your expectations for the trip on YouTube. There
-are some very informative YouTubers/vloggers on the AT, but I feel
-like most videos focus on the exciting/entertaining parts of the hike
-while skipping the boring/painful/uncomfortable/dangerous parts. The pictures
-that I took of my own trip have this same bias. If nothing else,
-I didn't want to get my phone wet by taking a picture in the pouring 
-rain!
-
-On the other side of this, don't base you expectations on the 
-famous book called _A Walk in the Woods_ by Bill Bryson. Bryson
-is a great author and this book is certainly entertaining in
-places, but it paints an overly negative picture of the experience.
-This shouldn't be surprising - stories of struggle and mishap 
-are entertaining and Bill is trying to sell books (and movie tickets).
-I read the first eight chapters but put it down after he started
-skipping miles in the Smokies. Not worth the time.
-
-Here are a few tips for dealing with the mental side of an AT hike:
-
-* Take preparation/shake-down seriously. Try to avoid doing anything
-for the first time on your actual thru-hike.  
-* Don't plan too far ahead - that can become overwhelming. Just focus on
-getting to the next water source, the next campsite, and the next
-resupply. Sometimes a plan that goes too far into the future can add 
-pressure to make a bunch of intermediate deadlines. If you have no plan then you're never behind! I'm a bad planner so
-perhaps this is self-serving, but when
-I started planning out a week or two things tended to start 
-derailing.  Just get yourself to the next campsite! I didn't even
-book my flight home until I was less than a week from the finish.
-* Always remember that your situation is temporary. The climb
-will end. The rain will stop. Your gear will dry. The ache in your 
-leg will subside (or at least move to the other leg). You'll meet 
-another hiker soon. You'll be in town soon. Hang in there, the
-problem will pass.
-* I tried to avoid checking on my mileage an/or elevation
-during the day. Constant checking of progress makes the day drag.
-* Text chains with family, classmates, friends back home, and 
-other hikers on the trail provided a big morale boost. 
-* Stretch mileage goals like the Four-State Challenge, the Connecticut 
-Challenge, or just trying to beat your previous mileage record are fun ways to break up the routine of the trip.
-* Always introduce yourself to others at the shelters/campsites and
-make an effort to eat dinner with the group. Your fellow hikers
-are a blessing. The human contact (even
-with hikers that you know you'll never see again) will help you
-to maintain your sanity.
-* Be honest with yourself before leaving on your hike: **some days
-(or weeks) on trail are really going to suck.** That's just part of 
-the AT experience. Don't be surprised and don't over-react in these
-situations. You'll get through it.
 
 Gear
 ----
