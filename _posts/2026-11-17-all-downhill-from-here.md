@@ -56,16 +56,19 @@ advantages of a late-season SOBO hike are:
 part of the summer.
 * Very few bugs.
 * Very little humidity.
-* If you move quickly, you should be able to finish before significant
+* If you move quickly you should be able to finish before significant
 snowfalls in the south.
-* The hardest part of the trail gets finished early.
+* The hardest part of the trail gets finished early when your legs are
+fresh.
 * There is much less competition for shelter/tent spots.
-By July the NOBO bubble has been completely thinned out.
+* By July the NOBO bubble has been completely thinned out.
 * Once you hit Vermont any NOBO crowds are gone.
 * Once you hit Massachusetts you are often alone.
 * Great fall colors for most of the trip.
 * River crossings are pretty mellow in late summer/fall.
-* SOBO is faster. It's not a coincidence that AT FKTs are usually set going south.
+* Obviously the weather is unpredictable, but August-November are
+statistically drier months on the AT (i.e. less rain).
+* SOBO is faster. It's not a coincidence that AT speed records are set going south.
 * The trail was meant to be hiked SOBO. It's not a coincidence that the rock at the start 
 of the approach trail at Amicalola Falls says "AT Maine to Georgia."
 * Based on my observations of all of the hikers I met, the SOBO personality type tends to be more focused on hiking
@@ -106,6 +109,8 @@ breakfasts at a point in the season when there are only
 a handful of hikers left in each state. Huge shout-out to [Jinx](https://www.instagram.com/jinxhikes/) who was setup near
 the 501 crossing in PA and gave be a Mountain Dew and a
 few bags of Doritos.
+* Depending on the year, it can be dry in the late season. Water
+may be harder to find.
 
 Preparation Notes
 -----------------
