@@ -270,6 +270,9 @@ My longest 24-hour period was logged during the AT Four-State
 Challenge across PA/MD/WV/VA. I did 48 miles that day but needed to
 take a day off to recover. That was fun!
 
+I was generally up at 4:00 AM, hiking at 4:30 AM or 5:00 AM (depending
+on breakfast plan), and asleep by 8:00 PM.
+
 I found it necessary to be up early and moving during every minute
 of daylight. This became even more important as the days got
 shorter through October and November - an important downside
