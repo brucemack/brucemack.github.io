@@ -607,14 +607,15 @@ I think this is solid advice. That said, I wasn't able to articulate
 a clear reason why I was doing the hike before I left, although I was
 confident that there was a "why" that would reveal itself along the way. As the trip went on I did
 gain more clarity on the reasons why I was hiking. Fortunately, when the bad
-days came I never considered quitting. Things all worked out
-in the end. 
+days came I never considered quitting. The good days far
+outnumbered the bad days. Things all worked out in the end. 
 
 Be cautious about basing your expectations for the trip on YouTube. There
 are some very informative YouTubers/vloggers on the AT, but I feel
 like most videos focus on the exciting/entertaining parts of the hike
 while skipping the boring/painful/uncomfortable/dangerous parts. The pictures
-that I took of my own trip have this same bias. If nothing else,
+that I took of my own trip have this same bias: all smiles and great
+views. If nothing else,
 I didn't want to get my phone wet by taking a picture in the pouring 
 rain!
 
