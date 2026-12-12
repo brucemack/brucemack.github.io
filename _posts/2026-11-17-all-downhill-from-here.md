@@ -351,7 +351,8 @@ off in the long run. I took 10 full zero days (i.e. no hiking) at these places:
 * The Libby Hostel, Gorham, NH. Rest before hitting the Whites.
 * Lake of the Clouds Hut, Mt. Washington, NH. Unexpected bad weather day in an exposed area.
 * The Mt. Washington Hotel, Crawford Notch, NH. Nice weekend off with Laura.
-* Hampton Inn Hotel, Stroudsburg, PA. Needed a mental break. 
+* Hampton Inn Hotel, Stroudsburg, PA. Needed a mental break from the
+relentlessly rocky terrain in PA.
 * Home, while passing close from the trail in New York. Home for a previously scheduled eye-doctor appointment and to visit family.
 * The White Tree Inn, Buena Vista, VA. Unexpected zero to dodge hurricane Isaias.
 * Day off to attend the Virginia Tech vs. Georgia Tech football game 
