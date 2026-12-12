@@ -400,7 +400,7 @@ I spent the night at each of these places:
 * AMC Mohican Outdoor Center, PA.
 * Holiday Inn Express outside of Duncannon, PA.
 * Hampton Inn Hotel, Stroudsburg, PA. 
-* Ironmaster's Mansion Hostel, Pine Grove Furnace State Park, PA.  
+* Ironmaster's Mansion Hostel, Pine Grove Furnace State Park, PA. And, yes, this place is haunted. 
 * Stay-At-Swatara Hostel, Jonestown, PA.
 * Quality Inn, Harpers Ferry, WV.
 * PATC Bear's Den Hostel, Virginia Roller Coaster, VA.
@@ -412,11 +412,11 @@ I spent the night at each of these places:
 * Boots Off Hostel, Hampton, TN.
 * Uncle Johnny's Hostel, Erwin, TN.
 * The Appalachian Trailer Hostel, Hot Springs, NC. 
-* Rambling Roots Hostel, Bryson City, NC
-* The Grove Hostel, Franklin, NC
-* Green Dragon Hostel, Hiawassee, GA
-* Above the Clouds Hostel, Suches, GA
-* The Amicalola Lodge, Amicalola State Park, GA
+* Rambling Roots Hostel, Bryson City, NC.
+* The Grove Hostel, Franklin, NC.
+* Green Dragon Hostel, Hiawassee, GA.
+* Above the Clouds Hostel, Suches, GA.
+* The Amicalola Lodge, Amicalola State Park, GA.
 
 This long list makes the trip look more planned than it actually
 was. The only two stops on the list that were pre-planned were the first
