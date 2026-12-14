@@ -1042,6 +1042,16 @@ into town.
 tent. Being able to do this quickly and efficiently during rain 
 is valuable so get your reps when its dry.
 
-
 ![AT](/assets/images/IMG_2069.jpg)
+
+"_The last three days,_  
+_the rain was unstoppable_.  
+_It was always cold, no sunshine._  
+_Yeah, runnin' down a dream_  
+_That never would come to me_  
+_Workin' on a mystery_  
+_Goin' wherever it leads_  
+_Runnin' down a dream_"  
+
+_-- Runnin' Down a Dream_, Tom Petty
 
