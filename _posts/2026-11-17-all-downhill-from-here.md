@@ -6,7 +6,7 @@ keywords:
   - Thru Hiking
   - Backpacking
 ---
-I recently completed a southbound thru hike of the Appalachian Trail. This
+I recently completed a southbound thru-hike of the Appalachian Trail. This
 page provides notes on my experience in case it helps others. There are 
 many good travel logs by AT hikers out there, mostly in video
 format. Instead of providing yet another day-by-day account of the trail, I'm 
@@ -111,6 +111,10 @@ the 501 crossing in PA and gave be a Mountain Dew and a
 few bags of Doritos.
 * Depending on the year, it can be dry in the late season. Water
 may be harder to find.
+* Finishing your hike on the summit of Springer Mountain is, well,
+less dramatic than finishing on the summit of Mount Katahdin. On
+the other hand, the bar at the Amicalola Falls Lodge is much closer to
+the finish than getting yourself into Millinocket!
 
 Preparation Notes
 -----------------
