@@ -49,7 +49,7 @@ me. A SOBO journey was the only viable option.
 
 The "usual" way to hike the AT is northbound starting in the early
 spring. I'm surely biased, but I think late-season SOBO is the better way to go. This
-is argued endlessly on the internet so I won't reiterate. For me the key
+is argued endlessly on the internet so I won't reiterate too much. For me the key
 advantages of a late-season SOBO hike are:
 
 * Works great for someone with other things going on in the first
@@ -67,7 +67,8 @@ fresh.
 * Great fall colors for most of the trip.
 * River crossings are pretty mellow in late summer/fall.
 * Obviously the weather is unpredictable, but August-November are
-statistically drier months on the AT (i.e. less rain).
+statistically drier months on the AT than April-July (i.e. less rain).
+* Very little mud, even in Vermont.
 * SOBO is faster. It's not a coincidence that AT speed records are set going south.
 * The trail was meant to be hiked SOBO. It's not a coincidence that the rock at the start 
 of the approach trail at Amicalola Falls says "AT Maine to Georgia."
@@ -86,7 +87,8 @@ encounter any other southbounders until New Hampshire. I was camping
 alone about 50% of the time in the south. 
 * Unless you like the cold, be ready for a relatively fast hike. It's
 counter-intuitive for those of us from the north, but the southern part of the AT gets
-cold in late October. You'll spend a lot of time above 5,000 feet (and below freezing) in NC, TN, and GA. The fear of snow had me up early and hiking south every morning!
+cold in late October. You'll spend a lot of time above 5,000 feet (and below freezing) in NC, TN, and GA. The fear of snow had me up early and hiking south every morning! As it turned out there was a pretty significant snowfall
+in the Smokies two days after I had passed through.
 
 In order to provide some balance, here are a few negatives of
 the late-season southbound journey you should keep in mind:
@@ -286,7 +288,7 @@ in the evening but sometimes found it necessary in order to reach a suitable cam
 I found that breaking camp in the dark in the morning was *way* easier
 than making camp in the dark at night - thus my morning bias. I 
 particularly hated coming into a tent/shelter site in the dark and 
-not being able to quickly locate the water source and/or bear box.
+not being able to quickly locate a flat spot, the water source, and the bear box/cable.
 
 Mornings were my favorite part of the day. I particularly liked
 starting early and getting on top of a clear summit for sunrise
@@ -309,9 +311,9 @@ the day.
 
 My planning pace between resupplies was 20 miles per day. Mentally, I found
 it helpful to supply for 4 20-mile days and then try to finish the stretch
-in 3 days.  I would often keep two sets of routes mapped in FarOut: one conservative set and one "push" set that was more aggressive. Finishing a food carry between towns one day early provided me with a huge
+in 3 days. I would often keep two sets of routes mapped in FarOut: one conservative set and one "push" set that was more aggressive. Finishing a food carry between towns one day early provided me with a huge
 mental boost. Plus, I could eat two days of food on the last day! This approach provided a good margin in case something went
-wrong - I never ran out of food on the trail. 
+wrong and I never ran out of food on the trail. 
 
 A big determinant of my daily mileage was the elevation profile. I tried to avoid days with more than 5,500 feet of vertical gain
 or days with a grade of more than 600 feet/mile. Sometimes this was 
@@ -319,8 +321,8 @@ impossible to avoid. The most "up" I did in one day was in the Smokies when
 I had a day with 8,500 feet of vertical ascent. That was tough going.
 
 I tried to minimize the number of zero days on the trail. I did NERO
-days (near zero) into towns frequently and even managed a few HERO
-days (resupply with no lost mileage) where the trail passed directly through a town.
+days (near zero, definitely less than 10) into towns frequently and even managed a few HERO
+days (quick resupply with no lost mileage) where the trail passed directly through a town.
 
 I rarely hiked directly with others. I found it better to hike at my
 own pace at all times. My "own pace" varied across the day. That said,
@@ -330,11 +332,12 @@ that would inevitably come up on trail. :-)
 
 I tried hard to avoid injury/illness. Both can cost days off trail.
 
-I was passing SOBOs pretty consistently in the second part 
+I was passing other SOBOs pretty consistently in the second part 
 of my trip, but not passing very quickly. I ended up camping 
-with a few different hikers/groups on consecutive nights before
+with a few different SOBO hikers/groups on consecutive nights before
 we naturally separated. Camping with familiar people is a lot
-of fun and is great for the mental state.
+of fun and is great for the mental state. However, I never joined
+a "trail family" for more than a few days.
 
 A few times I was asked whether my Thanksgiving deadline was
 adding unnecessary pressure or making the trip feel hurried.
@@ -369,7 +372,7 @@ relentlessly rocky terrain in PA.
 * The White Tree Inn, Buena Vista, VA. Unexpected zero to dodge hurricane Isaias.
 * Day off to attend the Virginia Tech vs. Georgia Tech football game 
 with my son, Blacksburg, VA.
-* The Appalachian Trailer Hostel, Hot Springs, NC. Double zero to rest before 
+* The Appalachian Trailer Hostel, Hot Springs, NC. Zero to rest before 
 entering the Great Smoky Mountain National Park.
 
 Nights Off Trail
@@ -408,7 +411,7 @@ I spent the night at each of these places:
 * The Notch Hostel, Franconia Notch, NH.
 * Hampton Inn Hotel, Manchester Center, VT.
 * Hotel Downstreet, North Adams, MA.
-* Home, while passing through New York.
+* Home, while passing through New York. A very nice stop, but it's really hard to leave home a second time in one trip.
 * AMC Mohican Outdoor Center, PA.
 * Holiday Inn Express outside of Duncannon, PA.
 * Hampton Inn Hotel, Stroudsburg, PA. 
@@ -424,11 +427,12 @@ I spent the night at each of these places:
 * Boots Off Hostel, Hampton, TN.
 * Uncle Johnny's Hostel, Erwin, TN.
 * The Appalachian Trailer Hostel, Hot Springs, NC. 
-* Rambling Roots Hostel, Bryson City, NC.
+* Rambling Roots Hostel, Bryson City, NC. Bookie is a rockstar.
 * The Grove Hostel, Franklin, NC.
 * Green Dragon Hostel, Hiawassee, GA.
 * Above the Clouds Hostel, Suches, GA.
-* The Amicalola Lodge, Amicalola State Park, GA.
+* The Amicalola Lodge, Amicalola State Park, GA. Technically not a
+night off since I was already finished the trail at that point.
 
 This long list makes the trip look more planned than it actually
 was. The only two stops on the list that were pre-planned were the first
@@ -474,6 +478,7 @@ along the trail.
 I slept in shelters about 8 times:
 * Three nights in the Smokies where it is mandated by the
 National Park Service.
+* The ski patrol house on the summit of Bromley in VT.
 * The other times during severe whether.
 
 I don't have a philosophical problem with the AT shelters, but I generally
@@ -641,8 +646,8 @@ getting yourself to the next water source, the next campsite, and the next
 resupply. Sometimes a plan that goes too far into the future can add 
 pressure to make a bunch of intermediate deadlines. If you have no plan then you're never behind! I'm a bad planner so
 perhaps this is self-serving, but when
-I started planning out a week or two things tended to start 
-derailing. Just get yourself to the next campsite! I didn't even
+I started planning out a week or two things tended to 
+derail. Just get yourself to the next campsite! I didn't even
 book my flight home until I was less than a week from the finish.
 * Always remember that your situation is temporary. The climb
 will end. The rain will stop. Your gear will dry. The ache in your 
@@ -655,7 +660,7 @@ during the day. Constant checking of progress makes the day drag.
 other hikers on the trail provided a big morale boost. 
 * Stretch mileage goals like the Four-State Challenge, the Connecticut 
 Challenge, or just trying to beat your previous mileage record are fun ways to break up the routine of the trip.
-* Always introduce yourself to others at the shelters/campsites and
+* Always introduce yourself to others at the shelters/campsites/hostels and
 make an effort to eat dinner with the group. Your fellow hikers
 are a blessing. The human contact (even
 with hikers that you know you'll never see again) will help you
