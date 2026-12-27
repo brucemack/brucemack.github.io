@@ -678,8 +678,8 @@ Actually, he suggested that I use a stronger expletive, but
 you get the idea. He even made me practice on him a few times until
 my delivery was sufficiently convincing. His point was well taken: you're probably not going to
 make it all the way unless you are 100% all-in on your goal. No hedges
-or caveats. That was a
-simple but valuable piece of advice that I reflected on many times
+or caveats. That was
+simple but valuable advice that I reflected on many times
 during the next four months of my hike.
 * Problems always seemed more serious at night when I was tired.
 Nine times out of ten everything was great the next morning after 
