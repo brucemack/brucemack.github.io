@@ -670,12 +670,13 @@ that really stuck with me. Very often other hikers that you cross
 paths with will make friendly conversation by asking where you 
 are headed. NOBOs would often ask me if I was "going all the way,"
 meaning: _all the way to GA?_ To avoid cockiness (or maybe to
-avoid a jinx) I would often reply with some modest hedge like "_well,
+avoid a jinx) I would often reply to that question with some modest hedge like "_well,
 I'm going to try_" or "_I hope so_" or "_I'm going to get as far south as I can before winter_". One NOBO guy who had walked nearly 2,000 miles
 told me that I needed to change my answer to an emphatic "**HECK YES!**"
 Actually, he suggested that I use a stronger expletive, but
 you get the idea. His point was well taken: you're probably not going to
-make it all the way unless you are 100% all-in on your goal. That was a
+make it all the way unless you are 100% all-in on your goal. No hedges
+or caveats. That was a
 simple but valuable piece of advice that I reflected on many times
 during the next four months of my hike.
 * Problems always seemed more serious at night when I was tired.
