@@ -532,6 +532,11 @@ them and were happy to share contact information. These relationships
 are reciprocal since the drivers to the south do the same to hand
 NOBO hikers up the trail. I think I started this chain in PA and used
 the recommendations all the way to GA.
+* Always cultivate friendly conversations with day-hikers or
+weekend campers that you
+encounter in the woods. They will often turn into a free ride
+into town. Day-hikers/weekend warriors are fascinated by harrowing
+trail stories from long-distance thru-hikers.
 
 Injuries/Illness
 ----------------
@@ -919,7 +924,7 @@ particularly when it was wet out. You should take this issue seriously
 since the loss of dexterity in your fingers can make many other 
 hiking tasks (eating, gathering water, setting up a tent, etc.)
 difficult or maybe impossible. This is an under-appreciated risk
-when you are sitting home planning your hike from a warm place.
+when you are sitting at home planning your hike.
 
 General notes about clothing: 
 * Every item of clothing you have 
@@ -1060,9 +1065,6 @@ I almost lost my pack in the dark.
 there already. When getting up at night it's very easy to lose 
 track of your tent in the dark. This is even more important when 
 it is very foggy.
-* Always cultivate friendly conversations with day-hikers that you
-encounter in the woods. They will often turn into a free ride
-into town.
 * Practice unpacking and packing while zipped completely into your
 tent. Being able to do this quickly and efficiently during rain 
 is valuable so get your reps when its dry.
