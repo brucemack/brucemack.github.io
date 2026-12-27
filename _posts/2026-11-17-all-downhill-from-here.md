@@ -665,7 +665,20 @@ make an effort to eat dinner with the group. Your fellow hikers
 are a blessing. The human contact (even
 with hikers that you know you'll never see again) will help you
 to maintain your sanity.
-* Things always seemed more serious at night when I was tired.
+* I got some advice in Maine a few days into my hike
+that really stuck with me. Very often other hikers that you cross
+paths with will make friendly conversation by asking where you 
+are headed. NOBOs would often ask me if I was "going all the way,"
+meaning: _all the way to GA?_ To avoid cockiness (or maybe to
+avoid a jinx) I would often reply with some modest hedge like "_well,
+I'm going to try_" or "_I hope so_" or "_I'm going to get as far south as I can before winter_". One NOBO guy who had walked nearly 2,000 miles
+told me that I needed to change my answer to an emphatic "**HECK YES!**"
+Actually, he suggested that I use a stronger expletive, but
+you get the idea. His point was well taken: you're probably not going to
+make it all the way unless you are 100% all-in on your goal. That was a
+simple but valuable piece of advice that I reflected on many times
+during the next four months of my hike.
+* Problems always seemed more serious at night when I was tired.
 Nine times out of ten everything was great the next morning after 
 a good night sleep.
 * Be honest with yourself before leaving on your hike: **some days
@@ -898,8 +911,12 @@ Franklin, NC gave me
 a free AT neck gaiter when I was in buying a can of isobutane. That
 was a great/timely/versatile item as it got colder down south, I wore it 
 continuously south of Franklin, NC.
-* The only persistent problem I had was cold fingers in the south,
-particularly when it was wet out.
+* The only persistent clothing problem I had was cold fingers in the south,
+particularly when it was wet out. You should take this issue seriously
+since the loss of dexterity in your fingers can make many other 
+hiking tasks (eating, gathering water, setting up a tent, etc.)
+difficult or maybe impossible. This is an under-appreciated risk
+when you are sitting home planning your hike from a warm place.
 
 General notes about clothing: 
 * Every item of clothing you have 
@@ -1026,7 +1043,7 @@ much slower pace**. Fear-mongering notwithstanding, I went over
 the Bigelows and down the Mahoosuc Arm 
 in pouring rain (not on the same day!) and didn't feel like I was 
 doing anything unreasonably dangerous. In both cases I needed to move very 
-slowly/carefully. 
+slowly/carefully.
 
 Random Tips
 -----------
