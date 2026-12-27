@@ -668,10 +668,11 @@ to maintain your sanity.
 * I got some advice in Maine a few days into my hike
 that really stuck with me. Very often other hikers that you cross
 paths with will make friendly conversation by asking where you 
-are headed. NOBOs would often ask me if I was "going all the way,"
-meaning: _all the way to GA?_ To avoid cockiness (or maybe to
-avoid a jinx) I would often reply to that question with some modest hedge like "_well,
-I'm going to try_" or "_I hope so_" or "_I'm going to get as far south as I can before winter_". One NOBO guy who had walked nearly 2,000 miles
+are headed. NOBOs would frequently ask me if I was "going all the way,"
+meaning: _all the way to Springer Mountain?_ To avoid cockiness (or maybe to
+avoid a jinx) I would reply to that question with some modest hedge like "_well,
+I'm going to try_" or "_I hope so_" or "_I'm going to get as far south as I can before winter_". One NOBO guy who had walked over 2,000 miles
+by that point
 told me that I needed to change my answer to an emphatic "**HECK YES!**"
 Actually, he suggested that I use a stronger expletive, but
 you get the idea. His point was well taken: you're probably not going to
