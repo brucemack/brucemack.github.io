@@ -654,7 +654,7 @@ will end. The rain will stop. Your gear will dry. The ache in your
 leg will subside (or at least move to the other leg). You'll meet 
 another hiker soon. You'll be in town soon. Hang in there, the
 problem will pass.
-* I tried to avoid checking on my mileage an/or elevation
+* I tried to avoid checking on my mileage and/or elevation
 during the day. Constant checking of progress makes the day drag.
 * Text chains with family, classmates, friends back home, and 
 other hikers on the trail provided a big morale boost. 
@@ -681,8 +681,8 @@ make it all the way unless you are 100% all-in on your goal. No hedges
 or caveats. That was
 simple but valuable advice that I reflected on many times
 during the next four months of my hike.
-* Problems always seemed more serious at night when I was tired.
-Nine times out of ten everything was great the next morning after 
+* Problems always seemed more serious at night when I was tired and hungry.
+Nine times out of ten everything was better the next morning after 
 a good night sleep.
 * Be honest with yourself before leaving on your hike: **some days
 (or weeks) on trail are really going to suck.** That's just part of 
