@@ -30,7 +30,7 @@ is about. I hiked southbound (SOBO) starting on July 20 and finished on November
 a few days in the north prior to my official start (about 50 miles) and did the AT 
 approach trail in Amicalola State Park in Georgia after my official finish (about 9 miles). So my total mileage was around 2,260. My hike lasted around 130 days.
  
-I averaged around 17.5 miles per day. I took 10 days off. My average daily
+I averaged around 17.5 miles per day. I took 9 days off. My average daily
 mileage started around 10-12 miles per day and ended around 25 miles per day.
 
 I was very lucky to have the opportunity to walk away from all responsibilities of life for four months. There were a few really bad days on trail, but generally speaking I enjoyed
@@ -355,92 +355,6 @@ trip.
 You'll hear this advice often and it's true: "fast" hikers don't walk
 fast, they just walk for more hours.
 
-Zero Days
----------
-
-Zero-mileage days are important for recovery, both physical and mental.
-Take your zeroes even if you are trying to move quickly - it pays
-off in the long run. I took 10 full zero days (i.e. no hiking) at these places:
-
-* Shaw's Hiker Hostel, Monson, ME. Recovery from the 100 Mile Wilderness.
-* The Libby Hostel, Gorham, NH. Rest before hitting the Whites.
-* Lake of the Clouds Hut, Mt. Washington, NH. Unexpected bad weather day in an exposed area.
-* The Mt. Washington Hotel, Crawford Notch, NH. Nice weekend off with Laura.
-* Hampton Inn Hotel, Stroudsburg, PA. Needed a mental break from the
-relentlessly rocky terrain in PA.
-* Home, while passing close from the trail in New York. Home for a previously scheduled eye-doctor appointment and to visit family.
-* The White Tree Inn, Buena Vista, VA. Unexpected zero to dodge hurricane Isaias.
-* Day off to attend the Virginia Tech vs. Georgia Tech football game 
-with my son, Blacksburg, VA.
-* The Appalachian Trailer Hostel, Hot Springs, NC. Zero to rest before 
-entering the Great Smoky Mountain National Park.
-
-Nights Off Trail
-----------------
-
-On average, I got off trail for the night every 5 days. That provided
-a very good balance between making fast miles south and having a break for a 
-hot shower and a good meal. I also used these trips off trail to resupply.
-
-I really liked all of the places I stayed so I can recommend all of the following
-without hesitation. A few of these place were more primitive than 
-others, but compared to 
-sleeping in my tent all nights off trail felt luxurious. 
-
-My advice to hikers: 
-* I didn't appreciate this before I left, but the AT hiker hostels
-are generally a great experience. A lot of trail culture is embodied in the hostels. In general, hostels are better equipped to accommodate hikers than hotels. For example: try drying a wet tent
-at a nice hotel. The farther south I got, the more I favored hostels 
-over hotels.
-* Do your homework before staying at a random hostel
-on trail. There are some really bad ones (possibly dangerous) that you want to avoid. I'm 
-not going to get into those details - you can figure it out by talking
-to the hikers moving in the opposite direction. Be careful out there.
-* FarOut is great, but it only lists the hotels that have specifically
-registered themselves. There are sometimes better places to stay that aren't listed in FarOut.
-
-I spent the night at each of these places:
-
-* Shaw's Hiker Hostel, Monson, ME.
-* The Sterling Inn, Caratunk, ME.
-* The Sugarloaf Resort, Stratton, ME.
-* Pine Ellis Hiker Hostel, Andover, ME.
-* AMC Lake of the Clouds Hut, Mt. Washington, NH. 
-* AMC Mizpah Spring Hut, Mt. Pierce, NH.
-* The Mt. Washington Hotel, Crawford Notch, NH.
-* The Notch Hostel, Franconia Notch, NH.
-* Hampton Inn Hotel, Manchester Center, VT.
-* Hotel Downstreet, North Adams, MA.
-* Home, while passing through New York. A very nice stop, but it's really hard to leave home a second time in one trip.
-* AMC Mohican Outdoor Center, PA.
-* Holiday Inn Express outside of Duncannon, PA.
-* Hampton Inn Hotel, Stroudsburg, PA. 
-* Ironmaster's Mansion Hostel, Pine Grove Furnace State Park, PA. And, yes, this place is haunted. 
-* Stay-At-Swatara Hostel, Jonestown, PA.
-* Quality Inn, Harpers Ferry, WV.
-* PATC Bear's Den Hostel, Virginia Roller Coaster, VA.
-* The White Tree Inn, Buena Vista, VA.
-* Four Pines Hostel, VA.
-* Woods Hole Hostel, Pearisburg, VA.
-* Merry Inn Hiker Hostel, Marion, VA.
-* The Broken Fiddle Hostel, Damascus, VA.
-* Boots Off Hostel, Hampton, TN.
-* Uncle Johnny's Hostel, Erwin, TN.
-* The Appalachian Trailer Hostel, Hot Springs, NC. 
-* Rambling Roots Hostel, Bryson City, NC. Bookie is a rockstar.
-* The Grove Hostel, Franklin, NC.
-* Green Dragon Hostel, Hiawassee, GA.
-* Above the Clouds Hostel, Suches, GA.
-* The Amicalola Lodge, Amicalola State Park, GA. Technically not a
-night off since I was already finished the trail at that point.
-
-This long list makes the trip look more planned than it actually
-was. The only two stops on the list that were pre-planned were the first
-(Shaw's) and my weekend trip home. Other than the Mt. Washington
-Hotel, I had never heard of any of the other places. I think it works
-better this way: just take the nights off as/when you need them down the 
-track.
-
 Nights On Trail
 ---------------
 
@@ -508,6 +422,92 @@ It's interesting to see that the trail authorities are working on
 demolishing a few "non-conformant" shelters that are less than 1 mile 
 from a road. I'm assuming this is being done to manage the issue
 of non-hikers living in the AT shelters.
+
+Nights Off Trail
+----------------
+
+On average, I got off trail for the night every 5 days. That provided
+a very good balance between making fast miles south and having a break for a 
+hot shower and a good meal. I also used these trips off trail to resupply.
+
+I really liked all of the places I stayed so I can recommend all of the following
+without hesitation. A few of these place were more primitive than 
+others, but compared to 
+sleeping in my tent all nights off trail felt luxurious. 
+
+My advice to hikers: 
+* I didn't appreciate this before I left, but the AT hiker hostels
+are generally a great experience. A lot of trail culture is embodied in the hostels. In general, hostels are better equipped to accommodate hikers than hotels. For example: try drying a wet tent
+at a nice hotel. The farther south I got, the more I favored hostels 
+over hotels.
+* Do your homework before staying at a random hostel
+on trail. There are some really bad ones (possibly dangerous) that you want to avoid. I'm 
+not going to get into those details - you can figure it out by talking
+to the hikers moving in the opposite direction. Be careful out there.
+* FarOut is great, but it only lists the hotels that have specifically
+registered themselves. There are sometimes better places to stay that aren't listed in FarOut.
+
+I spent the night at each of these places:
+
+* Shaw's Hiker Hostel, Monson, ME.
+* The Sterling Inn, Caratunk, ME.
+* The Sugarloaf Resort, Stratton, ME.
+* Pine Ellis Hiker Hostel, Andover, ME.
+* AMC Lake of the Clouds Hut, Mt. Washington, NH. 
+* AMC Mizpah Spring Hut, Mt. Pierce, NH.
+* The Mt. Washington Hotel, Crawford Notch, NH.
+* The Notch Hostel, Franconia Notch, NH.
+* Hampton Inn Hotel, Manchester Center, VT.
+* Hotel Downstreet, North Adams, MA.
+* Home, while passing through New York. A very nice stop, but it's really hard to leave home a second time in one trip.
+* AMC Mohican Outdoor Center, PA.
+* Holiday Inn Express outside of Duncannon, PA.
+* Hampton Inn Hotel, Stroudsburg, PA. 
+* Ironmaster's Mansion Hostel, Pine Grove Furnace State Park, PA. And, yes, this place is haunted. 
+* Stay-At-Swatara Hostel, Jonestown, PA.
+* Quality Inn, Harpers Ferry, WV.
+* PATC Bear's Den Hostel, Virginia Roller Coaster, VA.
+* The White Tree Inn, Buena Vista, VA.
+* Four Pines Hostel, VA.
+* Woods Hole Hostel, Pearisburg, VA.
+* Merry Inn Hiker Hostel, Marion, VA.
+* The Broken Fiddle Hostel, Damascus, VA.
+* Boots Off Hostel, Hampton, TN.
+* Uncle Johnny's Hostel, Erwin, TN.
+* The Appalachian Trailer Hostel, Hot Springs, NC. 
+* Rambling Roots Hostel, Bryson City, NC. Bookie is a rockstar.
+* The Grove Hostel, Franklin, NC.
+* Green Dragon Hostel, Hiawassee, GA. Donna and Bill are amazing - the Poet and Hippie Chick of the South.
+* Above the Clouds Hostel, Suches, GA.
+* The Amicalola Lodge, Amicalola State Park, GA. Technically not a
+night off since I was already finished the trail at that point.
+
+This long list makes the trip look more planned than it actually
+was. The only two stops on the list that were pre-planned were the first
+(Shaw's) and my weekend trip home. Other than the Mt. Washington
+Hotel, I had never heard of any of the other places. I think it works
+better this way: just take the nights off as/when you need them down the 
+track.
+
+Zero Days
+---------
+
+Zero-mileage days are important for recovery, both physical and mental.
+Take your zeroes even if you are trying to move quickly - it pays
+off in the long run. I took 9 full zero days (i.e. no hiking) at these places:
+
+* Shaw's Hiker Hostel, Monson, ME. Recovery from the 100 Mile Wilderness.
+* The Libby Hostel, Gorham, NH. Rest before hitting the Whites.
+* Lake of the Clouds Hut, Mt. Washington, NH. Unexpected bad weather day in an exposed area.
+* The Mt. Washington Hotel, Crawford Notch, NH. Nice weekend off with Laura.
+* Hampton Inn Hotel, Stroudsburg, PA. Needed a mental break from the
+relentlessly rocky terrain in PA.
+* Home, while passing close from the trail in New York. Home for a previously scheduled eye-doctor appointment and to visit family.
+* The White Tree Inn, Buena Vista, VA. Unexpected zero to dodge hurricane Isaias.
+* Day off to attend the Virginia Tech vs. Georgia Tech football game 
+with my son, Blacksburg, VA.
+* The Appalachian Trailer Hostel, Hot Springs, NC. Zero to rest before 
+entering the Great Smoky Mountain National Park.
 
 Getting Around
 --------------
@@ -678,13 +678,13 @@ meaning: _all the way to Springer Mountain?_ To avoid cockiness (or maybe to
 avoid a jinx) I would reply to that question with some modest hedge like "_well,
 I'm going to try_" or "_I hope so_" or "_I'm going to get as far south as I can before winter_". One NOBO guy who had walked over 2,000 miles
 by that point
-told me that I needed to change my answer to an emphatic "**HECK YES!**"
-Actually, he suggested that I use a stronger expletive, but
+told me that I needed to change my answer to "**HECK YES!**"
+Actually, he suggested that I use a much stronger expletive, but
 you get the idea. He even made me practice on him a few times until
 my delivery was sufficiently convincing. His point was well taken: you're probably not going to
-make it all the way unless you are 100% all-in on your goal. No hedges
+make it all the way unless you are all-in on the goal. No hedges
 or caveats. That was
-simple but valuable advice that I reflected on many times
+simple, but valuable advice that I reflected on many times
 during the next four months of my hike.
 * Problems always seemed more serious at night when I was tired and hungry.
 Nine times out of ten everything was better the next morning after 
