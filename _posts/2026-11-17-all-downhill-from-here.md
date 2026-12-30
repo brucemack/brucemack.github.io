@@ -175,7 +175,7 @@ Itinerary:
 
 * I drove to the parking lot at Lafayette Campground and parked my car
 in the part of the lot used by overnight hikers. 
-* I hiked up the popular Old Bridal Path trail past the Greenleaf Hut and
+* I hiked up the popular Old Bridle Path trail past the Greenleaf Hut and
 then up to the summit of Mt. Lafayette to pick up the AT. 
 * I hiked
 north across Garfield Mountain and a few others mountains in the Presidential Range.
