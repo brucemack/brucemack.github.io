@@ -22,3 +22,4 @@ Quoting from Dr. Maia Niguel Hoskin:
 > and then stress-testing it against a real counterargument. That muscle atrophies exactly like any
 > other, through disuse.
 
+And [an interesting Forbes article entitled](https://www.forbes.com/sites/jasminebrowley/2026/01/13/everyone-has-the-answer-now-fewer-workers-can-explain-it/) "The Rise Of Anti-Intellectualism: Everyone Has The Answer Now. Fewer Workers Can Explain It"
